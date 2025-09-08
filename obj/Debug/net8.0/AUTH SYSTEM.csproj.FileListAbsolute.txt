@@ -157,3 +157,4 @@ C:\Users\akore\OneDrive\Desktop\AUTH SYSTEM\AUTH SYSTEM\bin\Debug\net8.0\MimeKit
 C:\Users\akore\OneDrive\Desktop\AUTH SYSTEM\AUTH SYSTEM\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
 C:\Users\akore\OneDrive\Desktop\AUTH SYSTEM\AUTH SYSTEM\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
 C:\Users\akore\OneDrive\Desktop\AUTH SYSTEM\AUTH SYSTEM\obj\Debug\net8.0\AUTH SYSTEM.sourcelink.json
+C:\Users\akore\OneDrive\Desktop\AUTH SYSTEM\AUTH SYSTEM\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
