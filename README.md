@@ -17,10 +17,10 @@ A .NET 8 authentication API with Redis and MailKit for OTP-based email verificat
 - `Redis__ConnectionString` = localhost:6379  
 
 ## API Documentation
-Swagger available at: `https://localhost:<port>/swagger`
+Swagger available at: `https://localhost:5001/swagger`
 
 ## GitHub Repository
 https://github.com/Habeeb958/AuthSystem
 
 ## Deployment Link
-Live API: `<deployment-link>`
+Live API: `https://authsystem-97jh.onrender.com/swagger/index.html`
