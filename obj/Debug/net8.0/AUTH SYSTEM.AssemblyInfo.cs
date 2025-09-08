@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AUTH SYSTEM")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c474fa9ea2fb13deb9b8e8221e419bfbc3d8746d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09672beff78d5e850dd33de3ce3492c773f9dfbb")]
 [assembly: System.Reflection.AssemblyProductAttribute("AUTH SYSTEM")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AUTH SYSTEM")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
